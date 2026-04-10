@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  background: #000;
+  color: #33ff33;
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace;
+}
+
+.app {
+  display: flex;
+  height: 100%;
+}
+
+.main-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.monitor-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.monitor-placeholder {
+  color: #33ff33;
+  font-size: 14px;
+  opacity: 0.5;
+  text-align: center;
+}
+
+.patient-header {
+  color: #33ff33;
+  font-size: 14px;
+  text-align: center;
+}
+
+.patient-header h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.patient-header .detail {
+  font-size: 12px;
+  opacity: 0.6;
+}

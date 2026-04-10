@@ -1,0 +1,16 @@
+.monitor-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 16px;
+}
+
+.monitor-canvas {
+  border-radius: 8px;
+  box-shadow:
+    0 0 20px rgba(0, 255, 0, 0.05),
+    0 0 60px rgba(0, 0, 0, 0.8);
+  max-width: 100%;
+  height: auto;
+}

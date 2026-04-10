@@ -1,0 +1,490 @@
+{
+  "id": "5cbc121b-cd71-4428-b8b7-31e53eba8184",
+  "name": "Aaron697 Brekke496",
+  "gender": "male",
+  "birthDate": "1945-12-10",
+  "vitals": [
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2010-03-01T06:22:41-05:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 1.1844131388662626,
+      "unit": "{score}",
+      "dateTime": "2010-03-01T06:22:41-05:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2010-03-01T06:22:41-05:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2010-03-01T06:22:41-05:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 84.51637275024623,
+      "unit": "mm[Hg]",
+      "dateTime": "2010-03-01T06:22:41-05:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 119.11425717022348,
+      "unit": "mm[Hg]",
+      "dateTime": "2010-03-01T06:22:41-05:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2011-03-07T06:22:41-05:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 3.0111464244461583,
+      "unit": "{score}",
+      "dateTime": "2011-03-07T06:22:41-05:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2011-03-07T06:22:41-05:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2011-03-07T06:22:41-05:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 76.33842127833996,
+      "unit": "mm[Hg]",
+      "dateTime": "2011-03-07T06:22:41-05:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 108.06490941028646,
+      "unit": "mm[Hg]",
+      "dateTime": "2011-03-07T06:22:41-05:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2012-03-12T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 1.1576837118176848,
+      "unit": "{score}",
+      "dateTime": "2012-03-12T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2012-03-12T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2012-03-12T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 70.12878143635353,
+      "unit": "mm[Hg]",
+      "dateTime": "2012-03-12T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 107.08745337304765,
+      "unit": "mm[Hg]",
+      "dateTime": "2012-03-12T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2013-03-18T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 1.1673048866766504,
+      "unit": "{score}",
+      "dateTime": "2013-03-18T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2013-03-18T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2013-03-18T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 84.70834042713263,
+      "unit": "mm[Hg]",
+      "dateTime": "2013-03-18T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 107.88489088123139,
+      "unit": "mm[Hg]",
+      "dateTime": "2013-03-18T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2014-03-24T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 0.8381922055805364,
+      "unit": "{score}",
+      "dateTime": "2014-03-24T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2014-03-24T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2014-03-24T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 82.51956701589573,
+      "unit": "mm[Hg]",
+      "dateTime": "2014-03-24T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 126.10557018663744,
+      "unit": "mm[Hg]",
+      "dateTime": "2014-03-24T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2015-03-30T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 2.744325399190203,
+      "unit": "{score}",
+      "dateTime": "2015-03-30T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2015-03-30T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2015-03-30T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 73.98791789358756,
+      "unit": "mm[Hg]",
+      "dateTime": "2015-03-30T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 116.54641536827786,
+      "unit": "mm[Hg]",
+      "dateTime": "2015-03-30T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2016-04-04T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 3.0281347112366457,
+      "unit": "{score}",
+      "dateTime": "2016-04-04T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2016-04-04T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2016-04-04T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 72.77707154662787,
+      "unit": "mm[Hg]",
+      "dateTime": "2016-04-04T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 131.83746948635456,
+      "unit": "mm[Hg]",
+      "dateTime": "2016-04-04T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2017-04-10T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 1.3360302712414898,
+      "unit": "{score}",
+      "dateTime": "2017-04-10T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2017-04-10T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2017-04-10T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 79.28433596122858,
+      "unit": "mm[Hg]",
+      "dateTime": "2017-04-10T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 131.2070759032785,
+      "unit": "mm[Hg]",
+      "dateTime": "2017-04-10T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2018-04-16T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 0.5905871148257882,
+      "unit": "{score}",
+      "dateTime": "2018-04-16T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2018-04-16T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2018-04-16T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 78.03731079421466,
+      "unit": "mm[Hg]",
+      "dateTime": "2018-04-16T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 110.73027343556171,
+      "unit": "mm[Hg]",
+      "dateTime": "2018-04-16T07:22:41-04:00"
+    },
+    {
+      "code": "8302-2",
+      "display": "Body Height",
+      "value": 173.9018914060253,
+      "unit": "cm",
+      "dateTime": "2019-04-22T07:22:41-04:00"
+    },
+    {
+      "code": "72514-3",
+      "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "value": 0.5986102254328189,
+      "unit": "{score}",
+      "dateTime": "2019-04-22T07:22:41-04:00"
+    },
+    {
+      "code": "29463-7",
+      "display": "Body Weight",
+      "value": 84.16772963190675,
+      "unit": "kg",
+      "dateTime": "2019-04-22T07:22:41-04:00"
+    },
+    {
+      "code": "39156-5",
+      "display": "Body Mass Index",
+      "value": 27.831524855627176,
+      "unit": "kg/m2",
+      "dateTime": "2019-04-22T07:22:41-04:00"
+    },
+    {
+      "code": "8462-4",
+      "display": "Diastolic Blood Pressure",
+      "value": 87.58584140488502,
+      "unit": "mm[Hg]",
+      "dateTime": "2019-04-22T07:22:41-04:00"
+    },
+    {
+      "code": "8480-6",
+      "display": "Systolic Blood Pressure",
+      "value": 132.47190550909062,
+      "unit": "mm[Hg]",
+      "dateTime": "2019-04-22T07:22:41-04:00"
+    }
+  ],
+  "conditions": [
+    {
+      "code": "410429000",
+      "display": "Cardiac Arrest",
+      "onsetDateTime": "1965-11-15T06:22:41-05:00",
+      "abatementDateTime": null
+    },
+    {
+      "code": "429007001",
+      "display": "History of cardiac arrest (situation)",
+      "onsetDateTime": "1965-11-15T06:22:41-05:00",
+      "abatementDateTime": null
+    },
+    {
+      "code": "162864005",
+      "display": "Body mass index 30+ - obesity (finding)",
+      "onsetDateTime": "1977-02-21T06:22:41-05:00",
+      "abatementDateTime": null
+    },
+    {
+      "code": "15777000",
+      "display": "Prediabetes",
+      "onsetDateTime": "1987-12-21T06:22:41-05:00",
+      "abatementDateTime": null
+    },
+    {
+      "code": "271737000",
+      "display": "Anemia (disorder)",
+      "onsetDateTime": "1987-12-21T06:22:41-05:00",
+      "abatementDateTime": null
+    },
+    {
+      "code": "68496003",
+      "display": "Polyp of colon",
+      "onsetDateTime": "2010-12-07T06:22:41-05:00",
+      "abatementDateTime": "2012-03-31T07:22:41-04:00"
+    },
+    {
+      "code": "444814009",
+      "display": "Viral sinusitis (disorder)",
+      "onsetDateTime": "2011-11-03T07:22:41-04:00",
+      "abatementDateTime": "2011-11-17T06:22:41-05:00"
+    },
+    {
+      "code": "444814009",
+      "display": "Viral sinusitis (disorder)",
+      "onsetDateTime": "2013-01-18T06:22:41-05:00",
+      "abatementDateTime": "2013-02-08T06:22:41-05:00"
+    },
+    {
+      "code": "444814009",
+      "display": "Viral sinusitis (disorder)",
+      "onsetDateTime": "2013-10-13T07:22:41-04:00",
+      "abatementDateTime": "2013-11-03T06:22:41-05:00"
+    },
+    {
+      "code": "58150001",
+      "display": "Fracture of clavicle",
+      "onsetDateTime": "2016-05-21T07:22:41-04:00",
+      "abatementDateTime": "2016-06-20T07:22:41-04:00"
+    }
+  ]
+}

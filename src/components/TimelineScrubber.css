@@ -1,0 +1,78 @@
+.timeline-scrubber {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  background: #0a0a0a;
+  border-top: 1px solid #1a3a1a;
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  font-size: 11px;
+  min-height: 40px;
+}
+
+.timeline-label {
+  color: #33ff33;
+  font-weight: 600;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.timeline-date-start,
+.timeline-date-end {
+  color: #1a5a1a;
+  white-space: nowrap;
+  font-size: 10px;
+}
+
+.timeline-current {
+  color: #88aa88;
+  white-space: nowrap;
+  margin-left: auto;
+  font-size: 10px;
+}
+
+/* Custom range slider */
+.timeline-slider {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: #1a3a1a;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.timeline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #33ff33;
+  border-radius: 50%;
+  border: 2px solid #0a0a0a;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(0, 255, 0, 0.4);
+}
+
+.timeline-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #33ff33;
+  border-radius: 50%;
+  border: 2px solid #0a0a0a;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(0, 255, 0, 0.4);
+}
+
+.timeline-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #1a3a1a;
+  border-radius: 2px;
+}
+
+.timeline-slider::-moz-range-track {
+  height: 4px;
+  background: #1a3a1a;
+  border-radius: 2px;
+}
